@@ -25,7 +25,7 @@ Import functionality:
 
 -   **importData** – fast thanks to
     [data.table](https://CRAN.R-project.org/package=data.table)::[fread](https://www.rdocumentation.org/packages/data.table/functions/fread/)
--   **importDataLabels** – as above
+-   **importLabels** – as above
 -   **importMetabase** – as above
 -   **importDataList** – reflects the hierarchical structure of the
     Eurostat tree of datasets – fast transformation of the raw [Table of
